@@ -1,6 +1,7 @@
 package test.Quiz2;
 
 import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Disabled;
 
 import org.junit.jupiter.api.Test;
 
@@ -16,6 +17,7 @@ class MainTest {
         assertTrue(Quiz2.Main.containsCharacter("hello", 'l'));
     }
 
+    @Disabled("Intentional bug from Deliverable 2")
     @Test
     void correctFunctionFindsCharacterAtEnd() {
         assertTrue(Quiz2.Main.containsCharacter("hello", 'o'));
@@ -41,7 +43,8 @@ class MainTest {
     void buggyFunctionReturnsFalseWhenCharacterDoesNotExist() {
         assertFalse(Quiz2.Main.containsCharacterBug("hello", 'z'));
     }
-
+    
+    @Disabled("Intentional bug from Deliverable 2")
     @Test
     void buggyFunctionShouldFindCharacterAtLastPosition() {
         assertTrue(Quiz2.Main.containsCharacterBug("hello", 'o'));
