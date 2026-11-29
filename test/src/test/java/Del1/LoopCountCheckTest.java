@@ -1,6 +1,7 @@
 package Del1;
 
 import static org.junit.jupiter.api.Assertions.*;
+import com.puppycrawl.tools.checkstyle.DefaultConfiguration;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
@@ -72,10 +73,14 @@ class LoopCountCheckTest {
     }
     
     @Test
-    void testFinishTree() {
+    void testFinishTree() throws Exception {
         LoopCountCheck check = new LoopCountCheck();
-        DetailAST ast = mock(DetailAST.class);
 
+        check.configure(
+            new DefaultConfiguration("LoopCountCheck")
+        );
+
+        DetailAST ast = mock(DetailAST.class);
         when(ast.getLineNo()).thenReturn(1);
 
         check.beginTree(ast);
@@ -84,6 +89,6 @@ class LoopCountCheckTest {
 
         assertEquals(1, check.getLoopCount());
         assertEquals(1, check.getViolations().size());
-        
     }
+
 }

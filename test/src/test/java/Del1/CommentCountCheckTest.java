@@ -7,6 +7,7 @@ import org.junit.jupiter.api.Test;
 
 import com.puppycrawl.tools.checkstyle.api.DetailAST;
 import com.puppycrawl.tools.checkstyle.api.TokenTypes;
+import com.puppycrawl.tools.checkstyle.DefaultConfiguration;
 
 import Del1.CommentCountCheck;
 
@@ -91,10 +92,14 @@ class CommentCountCheckTest {
     }
     
     @Test
-    void testFinishTree() {
+    void testFinishTree() throws Exception {
         CommentCountCheck check = new CommentCountCheck();
-        DetailAST ast = mock(DetailAST.class);
 
+        check.configure(
+            new DefaultConfiguration("CommentCountCheck")
+        );
+
+        DetailAST ast = mock(DetailAST.class);
         when(ast.getLineNo()).thenReturn(1);
 
         check.beginTree(ast);
@@ -104,4 +109,5 @@ class CommentCountCheckTest {
         assertEquals(1, check.getCommentCount());
         assertEquals(1, check.getViolations().size());
     }
+
 }
