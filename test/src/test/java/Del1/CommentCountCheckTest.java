@@ -89,4 +89,19 @@ class CommentCountCheckTest {
 
         assertTrue(check.isCommentNodesRequired());
     }
+    
+    @Test
+    void testFinishTree() {
+        CommentCountCheck check = new CommentCountCheck();
+        DetailAST ast = mock(DetailAST.class);
+
+        when(ast.getLineNo()).thenReturn(1);
+
+        check.beginTree(ast);
+        check.visitToken(ast);
+        check.finishTree(ast);
+
+        assertEquals(1, check.getCommentCount());
+        assertEquals(1, check.getViolations().size());
+    }
 }

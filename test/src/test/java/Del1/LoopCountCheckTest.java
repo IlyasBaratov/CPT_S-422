@@ -70,4 +70,20 @@ class LoopCountCheckTest {
         LoopCountCheck check = new LoopCountCheck();
         assertEquals(0, check.getRequiredTokens().length);
     }
+    
+    @Test
+    void testFinishTree() {
+        LoopCountCheck check = new LoopCountCheck();
+        DetailAST ast = mock(DetailAST.class);
+
+        when(ast.getLineNo()).thenReturn(1);
+
+        check.beginTree(ast);
+        check.visitToken(ast);
+        check.finishTree(ast);
+
+        assertEquals(1, check.getLoopCount());
+        assertEquals(1, check.getViolations().size());
+        
+    }
 }
