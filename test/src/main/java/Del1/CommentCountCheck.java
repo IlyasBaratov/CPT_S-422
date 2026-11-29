@@ -84,7 +84,7 @@ public class CommentCountCheck extends AbstractCheck {
     public void visitToken(DetailAST ast) {
         commentCount++;
     }
-
+ 
     /**
      * Output the final number of comments after processing the file.
      *
@@ -93,5 +93,9 @@ public class CommentCountCheck extends AbstractCheck {
     @Override
     public void finishTree(DetailAST rootAST) {
         log(rootAST.getLineNo(), MSG_COMMENT_COUNT + " is " + commentCount + " IB");
+    }
+    
+    public int getCommentCount() {
+        return commentCount;
     }
 }
