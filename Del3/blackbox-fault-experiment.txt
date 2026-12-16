@@ -1,0 +1,7 @@
+Temporary fault: map POST_INC to INC only in distinct operator set
+Batch 1:
+Black-box assertions: 48/48 passed
+Batch 2:
+FAIL Increment.java Del2.DistinctOperatorsCheck expected=3.000 actual=2.0
+FAIL Increment.java Del2.HalsteadVolumeCheck expected=25.266 actual=23.265
+Black-box assertions: 78/80 passed

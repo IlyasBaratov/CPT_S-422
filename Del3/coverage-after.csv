@@ -1,0 +1,10 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+test,Del1,CommentCountCheck,0,46,0,0,0,14,0,9,0,9
+test,Del1,LoopCountCheck,0,48,0,0,0,14,0,8,0,8
+test,Del2,DistinctOperandsCheck,0,9,0,0,0,3,0,3,0,3
+test,Del2,TotalOperandsCheck,0,9,0,0,0,3,0,3,0,3
+test,Del2,HalsteadLengthCheck,0,12,0,0,0,3,0,3,0,3
+test,Del2,HalsteadBaseCheck,0,368,0,10,0,90,0,18,0,13
+test,Del2,DistinctOperatorsCheck,0,9,0,0,0,3,0,3,0,3
+test,Del2,TotalOperatorsCheck,0,9,0,0,0,3,0,3,0,3
+test,Del2,HalsteadVolumeCheck,0,31,0,2,0,10,0,4,0,3

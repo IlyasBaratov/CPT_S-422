@@ -1,0 +1,11 @@
+file,batch,faults,comments,loops,N1,N2,n1,n2
+Comments.java,1,C1,3,0,0,1,0,1
+Loops.java,1,L1,0,3,0,4,0,4
+Repeated.java,1,H1,0,0,4,7,2,4
+Unary.java,1,H2,0,0,3,4,3,4
+Pairing.java,1,H3,0,0,1,4,1,4
+Literals.java,1,H4,0,0,4,11,1,11
+CommentLookalikes.java,2,C2,1,0,1,4,1,4
+Nested.java,2,L2,0,2,0,6,0,5
+Increment.java,2,H5,0,0,3,6,3,4
+Reset.java,2,H6/R1,0,0,0,1,0,1

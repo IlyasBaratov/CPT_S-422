@@ -1,0 +1,161 @@
+Comments.java | Del1.CommentCountCheck | comment.count is 3 IB
+Comments.java | Del1.LoopCountCheck | loop.count is 0 IB
+Comments.java | Del2.DistinctOperandsCheck | Distinct Operands: 1
+Comments.java | Del2.DistinctOperatorsCheck | Distinct Operators: 0
+Comments.java | Del2.HalsteadLengthCheck | Halstead Length: 1
+Comments.java | Del2.HalsteadVolumeCheck | Halstead Volume: 0
+Comments.java | Del2.TotalOperandsCheck | Total Operands: 1
+Comments.java | Del2.TotalOperatorsCheck | Total Operators: 0
+Loops.java | Del1.CommentCountCheck | comment.count is 0 IB
+Loops.java | Del1.LoopCountCheck | loop.count is 3 IB
+Loops.java | Del2.DistinctOperandsCheck | Distinct Operands: 4
+Loops.java | Del2.DistinctOperatorsCheck | Distinct Operators: 0
+Loops.java | Del2.HalsteadLengthCheck | Halstead Length: 4
+Loops.java | Del2.HalsteadVolumeCheck | Halstead Volume: 8
+Loops.java | Del2.TotalOperandsCheck | Total Operands: 4
+Loops.java | Del2.TotalOperatorsCheck | Total Operators: 0
+Repeated.java | Del1.CommentCountCheck | comment.count is 0 IB
+Repeated.java | Del1.LoopCountCheck | loop.count is 0 IB
+Repeated.java | Del2.DistinctOperandsCheck | Distinct Operands: 4
+Repeated.java | Del2.DistinctOperatorsCheck | Distinct Operators: 2
+Repeated.java | Del2.HalsteadLengthCheck | Halstead Length: 11
+Repeated.java | Del2.HalsteadVolumeCheck | Halstead Volume: 28.435
+Repeated.java | Del2.TotalOperandsCheck | Total Operands: 7
+Repeated.java | Del2.TotalOperatorsCheck | Total Operators: 4
+Unary.java | Del1.CommentCountCheck | comment.count is 0 IB
+Unary.java | Del1.LoopCountCheck | loop.count is 0 IB
+Unary.java | Del2.DistinctOperandsCheck | Distinct Operands: 4
+Unary.java | Del2.DistinctOperatorsCheck | Distinct Operators: 3
+Unary.java | Del2.HalsteadLengthCheck | Halstead Length: 7
+Unary.java | Del2.HalsteadVolumeCheck | Halstead Volume: 19.651
+Unary.java | Del2.TotalOperandsCheck | Total Operands: 4
+Unary.java | Del2.TotalOperatorsCheck | Total Operators: 3
+Pairing.java | Del1.CommentCountCheck | comment.count is 0 IB
+Pairing.java | Del1.LoopCountCheck | loop.count is 0 IB
+Pairing.java | Del2.DistinctOperandsCheck | Distinct Operands: 4
+Pairing.java | Del2.DistinctOperatorsCheck | Distinct Operators: 1
+Pairing.java | Del2.HalsteadLengthCheck | Halstead Length: 5
+Pairing.java | Del2.HalsteadVolumeCheck | Halstead Volume: 11.61
+Pairing.java | Del2.TotalOperandsCheck | Total Operands: 4
+Pairing.java | Del2.TotalOperatorsCheck | Total Operators: 1
+Literals.java | Del1.CommentCountCheck | comment.count is 0 IB
+Literals.java | Del1.LoopCountCheck | loop.count is 0 IB
+Literals.java | Del2.DistinctOperandsCheck | Distinct Operands: 11
+Literals.java | Del2.DistinctOperatorsCheck | Distinct Operators: 1
+Literals.java | Del2.HalsteadLengthCheck | Halstead Length: 15
+Literals.java | Del2.HalsteadVolumeCheck | Halstead Volume: 53.774
+Literals.java | Del2.TotalOperandsCheck | Total Operands: 11
+Literals.java | Del2.TotalOperatorsCheck | Total Operators: 4
+CommentLookalikes.java | Del1.CommentCountCheck | comment.count is 1 IB
+CommentLookalikes.java | Del1.LoopCountCheck | loop.count is 0 IB
+CommentLookalikes.java | Del2.DistinctOperandsCheck | Distinct Operands: 4
+CommentLookalikes.java | Del2.DistinctOperatorsCheck | Distinct Operators: 1
+CommentLookalikes.java | Del2.HalsteadLengthCheck | Halstead Length: 5
+CommentLookalikes.java | Del2.HalsteadVolumeCheck | Halstead Volume: 11.61
+CommentLookalikes.java | Del2.TotalOperandsCheck | Total Operands: 4
+CommentLookalikes.java | Del2.TotalOperatorsCheck | Total Operators: 1
+Nested.java | Del1.CommentCountCheck | comment.count is 0 IB
+Nested.java | Del1.LoopCountCheck | loop.count is 2 IB
+Nested.java | Del2.DistinctOperandsCheck | Distinct Operands: 5
+Nested.java | Del2.DistinctOperatorsCheck | Distinct Operators: 0
+Nested.java | Del2.HalsteadLengthCheck | Halstead Length: 6
+Nested.java | Del2.HalsteadVolumeCheck | Halstead Volume: 13.932
+Nested.java | Del2.TotalOperandsCheck | Total Operands: 6
+Nested.java | Del2.TotalOperatorsCheck | Total Operators: 0
+Increment.java | Del1.CommentCountCheck | comment.count is 0 IB
+Increment.java | Del1.LoopCountCheck | loop.count is 0 IB
+Increment.java | Del2.DistinctOperandsCheck | Distinct Operands: 4
+Increment.java | Del2.DistinctOperatorsCheck | Distinct Operators: 3
+Increment.java | Del2.HalsteadLengthCheck | Halstead Length: 9
+Increment.java | Del2.HalsteadVolumeCheck | Halstead Volume: 25.266
+Increment.java | Del2.TotalOperandsCheck | Total Operands: 6
+Increment.java | Del2.TotalOperatorsCheck | Total Operators: 3
+Reset.java | Del1.CommentCountCheck | comment.count is 0 IB
+Reset.java | Del1.LoopCountCheck | loop.count is 0 IB
+Reset.java | Del2.DistinctOperandsCheck | Distinct Operands: 1
+Reset.java | Del2.DistinctOperatorsCheck | Distinct Operators: 0
+Reset.java | Del2.HalsteadLengthCheck | Halstead Length: 1
+Reset.java | Del2.HalsteadVolumeCheck | Halstead Volume: 0
+Reset.java | Del2.TotalOperandsCheck | Total Operands: 1
+Reset.java | Del2.TotalOperatorsCheck | Total Operators: 0
+PASS Comments.java Del1.CommentCountCheck expected=3.000 actual=3.0
+PASS Comments.java Del1.LoopCountCheck expected=0.000 actual=0.0
+PASS Comments.java Del2.TotalOperatorsCheck expected=0.000 actual=0.0
+PASS Comments.java Del2.TotalOperandsCheck expected=1.000 actual=1.0
+PASS Comments.java Del2.DistinctOperatorsCheck expected=0.000 actual=0.0
+PASS Comments.java Del2.DistinctOperandsCheck expected=1.000 actual=1.0
+PASS Comments.java Del2.HalsteadLengthCheck expected=1.000 actual=1.0
+PASS Comments.java Del2.HalsteadVolumeCheck expected=0.000 actual=0.0
+PASS Loops.java Del1.CommentCountCheck expected=0.000 actual=0.0
+PASS Loops.java Del1.LoopCountCheck expected=3.000 actual=3.0
+PASS Loops.java Del2.TotalOperatorsCheck expected=0.000 actual=0.0
+PASS Loops.java Del2.TotalOperandsCheck expected=4.000 actual=4.0
+PASS Loops.java Del2.DistinctOperatorsCheck expected=0.000 actual=0.0
+PASS Loops.java Del2.DistinctOperandsCheck expected=4.000 actual=4.0
+PASS Loops.java Del2.HalsteadLengthCheck expected=4.000 actual=4.0
+PASS Loops.java Del2.HalsteadVolumeCheck expected=8.000 actual=8.0
+PASS Repeated.java Del1.CommentCountCheck expected=0.000 actual=0.0
+PASS Repeated.java Del1.LoopCountCheck expected=0.000 actual=0.0
+PASS Repeated.java Del2.TotalOperatorsCheck expected=4.000 actual=4.0
+PASS Repeated.java Del2.TotalOperandsCheck expected=7.000 actual=7.0
+PASS Repeated.java Del2.DistinctOperatorsCheck expected=2.000 actual=2.0
+PASS Repeated.java Del2.DistinctOperandsCheck expected=4.000 actual=4.0
+PASS Repeated.java Del2.HalsteadLengthCheck expected=11.000 actual=11.0
+PASS Repeated.java Del2.HalsteadVolumeCheck expected=28.435 actual=28.435
+PASS Unary.java Del1.CommentCountCheck expected=0.000 actual=0.0
+PASS Unary.java Del1.LoopCountCheck expected=0.000 actual=0.0
+PASS Unary.java Del2.TotalOperatorsCheck expected=3.000 actual=3.0
+PASS Unary.java Del2.TotalOperandsCheck expected=4.000 actual=4.0
+PASS Unary.java Del2.DistinctOperatorsCheck expected=3.000 actual=3.0
+PASS Unary.java Del2.DistinctOperandsCheck expected=4.000 actual=4.0
+PASS Unary.java Del2.HalsteadLengthCheck expected=7.000 actual=7.0
+PASS Unary.java Del2.HalsteadVolumeCheck expected=19.651 actual=19.651
+PASS Pairing.java Del1.CommentCountCheck expected=0.000 actual=0.0
+PASS Pairing.java Del1.LoopCountCheck expected=0.000 actual=0.0
+PASS Pairing.java Del2.TotalOperatorsCheck expected=1.000 actual=1.0
+PASS Pairing.java Del2.TotalOperandsCheck expected=4.000 actual=4.0
+PASS Pairing.java Del2.DistinctOperatorsCheck expected=1.000 actual=1.0
+PASS Pairing.java Del2.DistinctOperandsCheck expected=4.000 actual=4.0
+PASS Pairing.java Del2.HalsteadLengthCheck expected=5.000 actual=5.0
+PASS Pairing.java Del2.HalsteadVolumeCheck expected=11.610 actual=11.61
+PASS Literals.java Del1.CommentCountCheck expected=0.000 actual=0.0
+PASS Literals.java Del1.LoopCountCheck expected=0.000 actual=0.0
+PASS Literals.java Del2.TotalOperatorsCheck expected=4.000 actual=4.0
+PASS Literals.java Del2.TotalOperandsCheck expected=11.000 actual=11.0
+PASS Literals.java Del2.DistinctOperatorsCheck expected=1.000 actual=1.0
+PASS Literals.java Del2.DistinctOperandsCheck expected=11.000 actual=11.0
+PASS Literals.java Del2.HalsteadLengthCheck expected=15.000 actual=15.0
+PASS Literals.java Del2.HalsteadVolumeCheck expected=53.774 actual=53.774
+PASS CommentLookalikes.java Del1.CommentCountCheck expected=1.000 actual=1.0
+PASS CommentLookalikes.java Del1.LoopCountCheck expected=0.000 actual=0.0
+PASS CommentLookalikes.java Del2.TotalOperatorsCheck expected=1.000 actual=1.0
+PASS CommentLookalikes.java Del2.TotalOperandsCheck expected=4.000 actual=4.0
+PASS CommentLookalikes.java Del2.DistinctOperatorsCheck expected=1.000 actual=1.0
+PASS CommentLookalikes.java Del2.DistinctOperandsCheck expected=4.000 actual=4.0
+PASS CommentLookalikes.java Del2.HalsteadLengthCheck expected=5.000 actual=5.0
+PASS CommentLookalikes.java Del2.HalsteadVolumeCheck expected=11.610 actual=11.61
+PASS Nested.java Del1.CommentCountCheck expected=0.000 actual=0.0
+PASS Nested.java Del1.LoopCountCheck expected=2.000 actual=2.0
+PASS Nested.java Del2.TotalOperatorsCheck expected=0.000 actual=0.0
+PASS Nested.java Del2.TotalOperandsCheck expected=6.000 actual=6.0
+PASS Nested.java Del2.DistinctOperatorsCheck expected=0.000 actual=0.0
+PASS Nested.java Del2.DistinctOperandsCheck expected=5.000 actual=5.0
+PASS Nested.java Del2.HalsteadLengthCheck expected=6.000 actual=6.0
+PASS Nested.java Del2.HalsteadVolumeCheck expected=13.932 actual=13.932
+PASS Increment.java Del1.CommentCountCheck expected=0.000 actual=0.0
+PASS Increment.java Del1.LoopCountCheck expected=0.000 actual=0.0
+PASS Increment.java Del2.TotalOperatorsCheck expected=3.000 actual=3.0
+PASS Increment.java Del2.TotalOperandsCheck expected=6.000 actual=6.0
+PASS Increment.java Del2.DistinctOperatorsCheck expected=3.000 actual=3.0
+PASS Increment.java Del2.DistinctOperandsCheck expected=4.000 actual=4.0
+PASS Increment.java Del2.HalsteadLengthCheck expected=9.000 actual=9.0
+PASS Increment.java Del2.HalsteadVolumeCheck expected=25.266 actual=25.266
+PASS Reset.java Del1.CommentCountCheck expected=0.000 actual=0.0
+PASS Reset.java Del1.LoopCountCheck expected=0.000 actual=0.0
+PASS Reset.java Del2.TotalOperatorsCheck expected=0.000 actual=0.0
+PASS Reset.java Del2.TotalOperandsCheck expected=1.000 actual=1.0
+PASS Reset.java Del2.DistinctOperatorsCheck expected=0.000 actual=0.0
+PASS Reset.java Del2.DistinctOperandsCheck expected=1.000 actual=1.0
+PASS Reset.java Del2.HalsteadLengthCheck expected=1.000 actual=1.0
+PASS Reset.java Del2.HalsteadVolumeCheck expected=0.000 actual=0.0
+Black-box assertions: 80/80 passed

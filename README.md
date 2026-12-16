@@ -1,8 +1,21 @@
 # CPT S 422 Checkstyle Metrics
 
-This Maven project implements two custom Checkstyle checks for Deliverable 1. Both are in `src/main/java/Del1/` and report one count per Java file.
+The Maven project is in [test/](test/). It contains two custom Checkstyle checks for Deliverable 1 and six Halstead checks for Deliverable 2.
 
-| Check | Definition and assumptions |
-| --- | --- |
-| `CommentCountCheck` | A `//` comment counts once. A `/* ... */` block or Javadoc comment counts once, even when it spans multiple lines. Comments containing code-like text are still comments. This is a count of comments, not lines of comments. |
-| `LoopCountCheck` | Each `for` (including enhanced `for`), `while`, or `do-while` statement counts once. Nested loops count separately. Loop-like text inside comments does not count. |
+| Check | Definition |
+|---|---|
+| CommentCountCheck | Count each line, block or Javadoc comment once. |
+| LoopCountCheck | Count each for, enhanced for, while and do-while statement once. |
+| TotalOperatorsCheck / TotalOperandsCheck | Count occurrences of supported operator/operand tokens. |
+| DistinctOperatorsCheck / DistinctOperandsCheck | Count unique operator kinds or operand texts. |
+| HalsteadLengthCheck | Sum total operator and operand counts. |
+| HalsteadVolumeCheck | Length times log2 of vocabulary, with zero for empty vocabulary. |
+
+[Deliverable 3 report, fault models, results and instructions](Del3/README.md).
+
+From the repository root, enter `test/` and use Java 21 (JDK) and Maven:
+```sh
+cd test
+mvn clean test
+mvn test-compile org.pitest:pitest-maven:mutationCoverage
+```
