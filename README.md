@@ -29,30 +29,6 @@ The checks analyze Java source files through Checkstyle's abstract syntax tree (
 - The checks are intended for parsable Java source. Invalid source, unusual language constructs, and all possible AST/token combinations are not exhaustively tested.
 - The extra-credit method-reference and cyclomatic-complexity metrics are outside the scope of this deliverable.
 
-## Project layout
-
-```text
-CPT_S-422/
-├── README.md
-├── Deliverable3_Report.md
-├── evidence/ (supporting test outputs)
-└── test/
-    ├── pom.xml
-    └── src/
-        ├── main/
-        │   ├── java/
-        │   │   ├── Del1/  (comment and loop checks; console engine)
-        │   │   └── Del2/  (Halstead checks and shared base)
-        │   └── resources/ (metric message bundles)
-        └── test/
-            ├── java/
-            │   ├── Del1/  (comment and loop unit tests)
-            │   ├── Del2/  (Halstead unit tests)
-            │   └── Del3/  (BlackBoxMetricTest.java)
-            └── resources/
-                └── blackbox/ (six Java source fixtures)
-```
-
 ## Testing
 
 - **White-box:** JUnit tests use Mockito to create AST nodes and exercise metric methods. `AdditionalMetricsTest` adds assertions for total/distinct counts, state resets, token configuration and unary operators. 
